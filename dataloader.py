@@ -61,6 +61,7 @@ def encode_data(data):
 
 if __name__ == "__main__":
     data = read_data('data/raw/job_salary_prediction_dataset.csv')
+    print("[debug] columns (raw):", list(data.columns))
     data = encode_data(data)
-    print(data.head())
+    print("[debug] columns (after encode):", list(data.columns))
 
